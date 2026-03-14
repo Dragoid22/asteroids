@@ -2,6 +2,7 @@
 # Edit at https://www.toptal.com/developers/gitignore?templates=macos,visualstudiocode,python
 
 game_state.jsonl
+game_events.jsonl
 
 ### macOS ###
 # General
